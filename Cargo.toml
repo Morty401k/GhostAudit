@@ -1,0 +1,19 @@
+[package]
+name = "ghostaudit_rust"
+version = "1.0.0"
+edition = "2021"
+description = "GhostAudit - authorized network security auditing with a native Rust GUI"
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["default_fonts", "glow"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+flate2 = "1"
+chrono = { version = "0.4", features = ["clock"] }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true
+codegen-units = 1
+panic = "abort"

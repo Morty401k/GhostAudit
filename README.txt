@@ -1,4 +1,4 @@
-GhostAudit Rust Edition
+GhostAudit
 ======================
 
 A Windows network security audit tool with a native graphical interface.
